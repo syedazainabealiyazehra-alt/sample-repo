@@ -1,3 +1,3 @@
 # sample-repo
 
-new changes
+new 
